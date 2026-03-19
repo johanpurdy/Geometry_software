@@ -231,7 +231,7 @@ if __name__ == "__main__":
         print(f"\nТест №{i+1}")
 
         test_polygons = generate_complex_test_scene(
-            num_figures=15
+            num_figures=100
         )
 
         solve_and_draw(test_polygons)
